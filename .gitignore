@@ -1,0 +1,57 @@
+# .gitignore para projetos Unity (ProjectHorizon)
+# Tudo aqui é gerado automaticamente pelo Unity ou pelo editor de código
+# e pode ser recriado a qualquer momento. Não precisa (nem deve) ir para o Git.
+
+# Pastas geradas pelo Unity (a Library sozinha pode ter vários GB)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Arquivos de projeto gerados para o editor de código (o Unity recria sozinho)
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+
+# Editores de código
+.vs/
+.vscode/
+.idea/
+
+# Arquivos de debug e símbolos
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+mono_crash.*
+
+# Builds e pacotes exportados
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+crashlytics-build.properties
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
