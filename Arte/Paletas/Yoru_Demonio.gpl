@@ -1,0 +1,17 @@
+GIMP Palette
+Name: Yoru Demonio
+Columns: 4
+#
+  5   4   8	Demonio: corpo 1
+ 14  12  20	Demonio: corpo 2
+ 26  23  36	Demonio: corpo 3
+ 42  36  56	Demonio: corpo 4
+255  74  82	Demonio: olhos 1
+ 14  12  20	Demonio: cachecol 1
+ 61  12  24	Demonio: cachecol 2
+122  10  28	Demonio: cachecol 3
+212  21  47	Demonio: cachecol 4
+122  10  28	Demonio: lamina 1
+212  21  47	Demonio: lamina 2
+255  74  82	Demonio: lamina 3
+255 214 210	Demonio: lamina 4

@@ -1,0 +1,29 @@
+GIMP Palette
+Name: Yoru
+Columns: 4
+#
+ 14  12  20	Contorno e cabelo 1
+ 29  26  43	Contorno e cabelo 2
+ 46  42  64	Contorno e cabelo 3
+ 74  67  96	Contorno e cabelo 4
+ 42  31  46	Olhos 1
+110  68  70	Pele 1
+176 122 106	Pele 2
+221 179 152	Pele 3
+244 220 198	Pele 4
+ 39  38  48	Manto cinza 1
+ 69  67  79	Manto cinza 2
+108 105 112	Manto cinza 3
+153 148 140	Manto cinza 4
+ 61  12  24	Cachecol vermelho 1
+112  20  37	Cachecol vermelho 2
+168  34  47	Cachecol vermelho 3
+220  74  60	Cachecol vermelho 4
+ 53  60  74	Metal (mascara e cabo) 1
+ 90 101 117	Metal (mascara e cabo) 2
+142 155 168	Metal (mascara e cabo) 3
+207 217 224	Metal (mascara e cabo) 4
+ 27 143 184	Lamina de luz 1
+ 95 227 255	Lamina de luz 2
+200 250 255	Lamina de luz 3
+255 255 255	Lamina de luz 4
