@@ -42,6 +42,7 @@ public class MovimentoDoJogador : MonoBehaviour
     // Entrada do jogador
     private float inputHorizontal;
     private int direcaoOlhando = 1; // 1 = direita, -1 = esquerda
+    public int DirecaoOlhando => direcaoOlhando;
 
     // Dash
     private bool estaDandoDash;
@@ -54,6 +55,8 @@ public class MovimentoDoJogador : MonoBehaviour
     private bool encostadoNaParede;
     private bool estaDeslizandoNaParede;
     private float contadorTravaParede;
+
+    
 
     void Start()
     {
